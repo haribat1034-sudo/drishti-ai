@@ -1,0 +1,29 @@
+define("content-analytics/routes/application",["exports","@babel/runtime/helpers/esm/defineProperty","@ember/destroyable","@ember/routing/route","@ember/object"],(function(e,t,r,n,a){"use strict"
+Object.defineProperty(e,"__esModule",{value:!0})
+e.default=void 0
+class s extends n.default{constructor(){super(...arguments);(0,t.default)(this,"modalCloseTransitionMethod","replaceWithExternal")}parentPath(){let e=this._router.currentPath
+e=e.replace(/.*authentication./,"")
+e=e.replace(`.${this._router.currentRouteName}`,"")
+return e}afterModel(e){if(!(0,r.isDestroying)(this)){(0,a.set)(e,"parentPath",this.parentPath.bind(this));(0,a.set)(e,"modalCloseTransitionMethod",this.modalCloseTransitionMethod)}}}e.default=s}))
+define("content-analytics/routes/content-analytics",["exports","@babel/runtime/helpers/esm/initializerDefineProperty","@babel/runtime/helpers/esm/defineProperty","@babel/runtime/helpers/esm/applyDecoratedDescriptor","@babel/runtime/helpers/esm/initializerWarningHelper","@ember/destroyable","@ember/routing/route","@ember/service"],(function(e,t,r,n,a,s,i,l){"use strict"
+Object.defineProperty(e,"__esModule",{value:!0})
+e.default=void 0
+var o,u,c
+e.default=(o=(0,l.inject)("router"),u=class extends i.default{constructor(){super(...arguments);(0,t.default)(this,"router",c,this)}model(e){if((0,s.isDestroying)(this))return
+const t=e.contentUrn
+this.router.transitionTo("post-summary.post-summary",t)}},c=(0,n.default)(u.prototype,"router",[o],{configurable:!0,enumerable:!0,writable:!0,initializer:null}),u)}))
+define("content-analytics/routes/post-analytics",["exports","@babel/runtime/helpers/esm/defineProperty","content-analytics/routes/content-analytics"],(function(e,t,r){"use strict"
+Object.defineProperty(e,"__esModule",{value:!0})
+e.default=void 0
+class n extends r.default{constructor(){super(...arguments);(0,t.default)(this,"pageKey","flagship3_me_post_analytics")}}e.default=n}))
+define("content-analytics/routes/share-analytics",["exports","@babel/runtime/helpers/esm/defineProperty","content-analytics/routes/content-analytics"],(function(e,t,r){"use strict"
+Object.defineProperty(e,"__esModule",{value:!0})
+e.default=void 0
+class n extends r.default{constructor(){super(...arguments);(0,t.default)(this,"pageKey","flagship3_me_share_analytics")}}e.default=n}))
+define("content-analytics/template-registry",[],(function(){}))
+define("content-analytics/templates/application",["exports","@ember/template-factory"],(function(e,t){"use strict"
+Object.defineProperty(e,"__esModule",{value:!0})
+e.default=void 0
+e.default=(0,t.createTemplateFactory)({id:"vGTa9er2",block:'[[[10,0],[14,1,"me-ca"],[12],[1,"\\n  "],[46,[28,[37,1],null,null],null,null,null],[1,"\\n"],[13]],[],false,["component","-outlet"]]',moduleName:"content-analytics/templates/application.hbs",isStrictMode:!1})}))
+
+//# sourceMappingURL=engine-vendor.map
